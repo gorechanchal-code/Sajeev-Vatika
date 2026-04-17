@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="@color/app_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/login_welcome"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_green"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etLoginUsername"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:hint="Username"
+        android:background="@drawable/rounded_input"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:paddingHorizontal="16dp"
+        android:inputType="text"
+        android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/etLoginPassword"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:hint="@string/hint_password"
+        android:background="@drawable/rounded_input"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:inputType="textPassword"
+        android:autofillHints="password"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_secondary"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="200dp"
+        android:layout_height="55dp"
+        android:text="@string/btn_login"
+        android:backgroundTint="@color/primary_green"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textAllCaps="false"/>
+
+    <TextView
+        android:id="@+id/tvOpenSignUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/login_create_account"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/primary_green"
+        android:textStyle="bold"/>
+
+</LinearLayout>

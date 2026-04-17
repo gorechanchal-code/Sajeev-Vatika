@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SajeevVatika" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#4CAF50</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:windowBackground">#F1F8E9</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1B5E20</item>
+
+        <item name="android:statusBarColor">#2E7D32</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+        <item name="colorSurfaceVariant">#FFFFFF</item> </style>
+
+    <style name="Theme.SajeevVatika" parent="Base.Theme.SajeevVatika" />
+</resources>

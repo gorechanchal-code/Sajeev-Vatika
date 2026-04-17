@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="growth_types">
+        <item>Select Growth Type</item>
+        <item>Tree</item><item>Shrub</item><item>Herb</item><item>Climber</item>
+    </string-array>
+
+    <string-array name="regions">
+        <item>Select Region</item>
+        <item>Central India (MP, Maharashtra)</item>
+        <item>Western India (Gujarat, Rajasthan)</item>
+        <item>South India (Tamil Nadu, Kerala)</item>
+        <item>North-East India (Assam, Bengal)</item>
+    </string-array>
+
+    <string-array name="sunlight_options">
+        <item>Select Sunlight</item>
+        <item>Full Sun (6+ hrs)</item>
+        <item>Partial Sun (4-5 hrs)</item>
+        <item>Partial Shade (2-3 hrs)</item>
+    </string-array>
+
+    <string-array name="water_options">
+        <item>Select Water Need</item>
+        <item>Low (300-650mm)</item>
+        <item>Moderate (1000-1500mm)</item>
+        <item>High (2000-3000mm)</item>
+    </string-array>
+
+    <string-array name="soil_options">
+        <item>Select Soil Type</item>
+        <item>Alluvial</item><item>Black (Regur)</item><item>Red</item>
+        <item>Laterite</item><item>Arid/Desert</item><item>Forest/Mountain</item>
+    </string-array>
+</resources>

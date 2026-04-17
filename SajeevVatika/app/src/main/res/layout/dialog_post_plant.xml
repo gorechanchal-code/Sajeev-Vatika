@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="32dp"
+    android:layout_margin="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Share Sighting"
+            android:textColor="#2E7D32"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Plant Name"
+            app:boxStrokeColor="#2E7D32">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDialogPlantName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#212121" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:layout_marginTop="12dp"
+            app:boxStrokeColor="#2E7D32">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDialogDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#212121"
+                android:lines="3" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnPickImage" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="SELECT PHOTO" android:textColor="#2E7D32" app:strokeColor="#2E7D32" app:icon="@android:drawable/ic_menu_camera" />
+
+        <ImageView android:id="@+id/ivDialogPreview" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="16dp" android:scaleType="centerCrop" android:background="#F5F5F5" android:src="@android:drawable/ic_menu_gallery" android:padding="45dp" app:tint="#BDBDBD"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:gravity="end">
+            <Button android:id="@+id/btnPostCancel" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cancel" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnPostSubmit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Post" android:backgroundTint="#2E7D32" app:cornerRadius="24dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

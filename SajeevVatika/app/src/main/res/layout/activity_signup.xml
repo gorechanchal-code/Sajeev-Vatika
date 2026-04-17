@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="@color/app_background"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Join Us"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_green"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/etSignUpName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="User Name"
+        android:background="@drawable/bg_edittext_curved"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etSignUpEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Email"
+        android:background="@drawable/bg_edittext_curved"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etSignUpPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Password"
+        android:background="@drawable/bg_edittext_curved"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:inputType="textPassword"
+        android:drawableEnd="@android:drawable/ic_menu_view"
+        android:drawableTint="@color/primary_green" />
+
+    <TextView
+        android:id="@+id/tvPasswordHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Must be 8+ characters with a number."
+        android:textColor="#757575"
+        android:textSize="12sp"
+        android:paddingHorizontal="8dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Confirm Password"
+        android:background="@drawable/bg_edittext_curved"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:inputType="textPassword"
+        android:drawableEnd="@android:drawable/ic_menu_view"
+        android:drawableTint="@color/primary_green"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnDoSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Create Account"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="@color/primary_green"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/tvOpenLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Sign In "
+        android:textColor="@color/primary_green"
+        android:layout_marginTop="24dp"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
